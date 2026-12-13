@@ -1,38 +1,55 @@
+
 :root {
-  --color-primary: #1a7a6e;
-  --color-primary-rgb: 26 122 110;
-  --color-light-green: #e2efee;
-  --color-black: #0d1e1c;
-  --color-white: #f4fafa;
+  /* Main Colors */
+  --color-primary: #555A91;
+  --color-primary-rgb: 85 90 145;
+  --color-light-green: #E8E7F3;
+  --color-black: #20243A;
+  --color-white: #FAF9FD;
   --color-white-rgb: 255 255 255;
-  --color-bg-green: #e8f4f2;
-  --color-bg-footer: #10211e;
-  --color-footer-title: #4b5752;
-  --color-footer-links: #868f8e;
-  --color-footer-logo: #5cc0b6;
-  --color-bg-green-btn: #d7eae7;
-  --color-border: #c5dedb;
-  --color-text: #3b5d59;
-  --color-small-title: #5cbfb6;
-  --color-card: #ffffff;
-  --color-card-soft: rgba(255, 255, 255, 0.5);
-  --color-card-glass: rgba(255, 255, 255, 0.3);
-  --color-border-try: rgba(255, 255, 255, 0.1);
-  --color-bg-green-light: #f3f8f8;
-  --color-dot-red: #ff5f57;
-  --color-dot-yellow: #febc2e;
-  --color-dot-green: #28c840;
-  --color-muted: rgba(59, 93, 89, 0.8);
-  --color-text-soft: rgba(59, 93, 89, 0.7);
-  --color-shadow-soft: rgba(13, 30, 28, 0.08);
-  --color-shadow-medium: rgba(13, 30, 28, 0.12);
-  --color-shadow-strong: rgba(15, 35, 33, 0.22);
-  --color-shadow-primary: rgba(26, 122, 110, 0.5);
-  --color-shadow-primary-soft: rgba(26, 122, 110, 0.3);
-  --color-primary-soft: rgba(26, 122, 110, 0.08);
-  --color-primary-soft-strong: rgba(26, 122, 110, 0.22);
-  --color-focus: #1f877a;
+
+  /* Backgrounds */
+  --color-bg-green: #F4F2FA;
+  --color-bg-footer: #20243A;
+  --color-bg-green-btn: #E1DFF0;
+  --color-bg-green-light: #F8F7FC;
+
+  /* Footer */
+  --color-footer-title: #A9A8BE;
+  --color-footer-links: #C2C1D2;
+  --color-footer-logo: #A9A5D5;
+
+  /* Borders & Text */
+  --color-border: #DCD9EB;
+  --color-text: #555675;
+  --color-small-title: #817DBB;
+  --color-card: #FFFFFF;
+  --color-card-soft: rgba(255, 255, 255, 0.75);
+  --color-card-glass: rgba(255, 255, 255, 0.45);
+  --color-border-try: rgba(255, 255, 255, 0.12);
+
+  /* Additional Colors */
+  --color-dot-red: #FF5F57;
+  --color-dot-yellow: #FEBC2E;
+  --color-dot-green: #28C840;
+
+  /* Text Opacity */
+  --color-muted: rgba(85, 86, 117, 0.8);
+  --color-text-soft: rgba(85, 86, 117, 0.7);
+
+  /* Shadows */
+  --color-shadow-soft: rgba(32, 36, 58, 0.08);
+  --color-shadow-medium: rgba(32, 36, 58, 0.12);
+  --color-shadow-strong: rgba(32, 36, 58, 0.22);
+  --color-shadow-primary: rgba(85, 90, 145, 0.5);
+  --color-shadow-primary-soft: rgba(85, 90, 145, 0.3);
+
+  /* Primary Variations */
+  --color-primary-soft: rgba(85, 90, 145, 0.08);
+  --color-primary-soft-strong: rgba(85, 90, 145, 0.22);
+  --color-focus: #41467D;
 }
+
 
 * {
   letter-spacing: -0.2px;
